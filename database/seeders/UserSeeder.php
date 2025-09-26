@@ -1,0 +1,42 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\User;
+
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+
+class UserSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        User::factory()->create([
+            'name' => 'admin',
+            'email' => 'admin@gmail.com',
+            'role' => 'admin',
+            'status' => 'active',
+        ]);
+        User::factory()->create([
+            'name' => 'vendor',
+            'email' => 'vendor@gmail.com',
+            'role' => 'vendor',
+            'status' => 'active',
+        ]);
+        User::factory()->create([
+            'name' => 'customer',
+            'email' => 'customer@gmail.com',
+            'role' => 'customer',
+            'status' => 'active',
+        ]);
+        User::factory()->create([
+            'name' => 'rider',
+            'email' => 'rider@gmail.com',
+            'role' => 'rider',
+            'status' => 'active',
+        ]);
+    }
+}
